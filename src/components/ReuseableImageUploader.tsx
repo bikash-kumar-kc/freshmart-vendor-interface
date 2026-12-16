@@ -18,7 +18,7 @@ interface ReusableImageUploaderProps {
 interface IUploadingFile {
   tempId: string;
   fileName: string;
-  progress: number; // 0-100
+  progress: number ; // 0-100
 }
 
 export default function ReusableImageUploader({
